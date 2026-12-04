@@ -11,22 +11,6 @@
 <body>
 
 <!-- =========================
-     OPENING INVITATION
-     ========================= -->
-
-<div id="opening-screen">
-  <div class="opening-content">
-    <button class="opening-language-button" data-opening-lang="en">OPEN</button>
-    <button class="opening-language-button" data-opening-lang="id">BUKA</button>
-    <button class="opening-language-button" data-opening-lang="ja">開ける</button>    
-  </div>
-</div>
-
-<audio id="wedding-music" loop>
-  <source src="assets/yuubenohoshi.mp3" type="audio/mpeg">
-</audio>
-
-<!-- =========================
      MAIN INVITATION
      ========================= -->
 
@@ -351,38 +335,71 @@
   </div>
 </section>
 
+
 <section>
-  <div class="container story">
+  <div class="container">
 
-    <div class="story-image"></div>
+    <div class="section-title" style="text-align:left;margin-bottom:25px">
+      <div class="small"
+           data-en="Our Story"
+           data-id="Kisah Kami"
+           data-ja="私たちの物語"></div>
+    </div>
 
-    <div class="story-text">
+    <div class="story">
 
-      <div class="section-title" style="text-align:left;margin-bottom:25px">
-        <div class="small"
-             data-en="Our Story"
-             data-id="Kisah Kami"
-             data-ja="私たちの物語"></div>
-
-        <h2
-          data-en="In silence"
-          data-id="Dalam Diam"
-          data-ja="言葉にならない想い"></h2>
+      <div class="story-image"
+           id="storyImage"
+           style="background-image:url('../assets/story-1.webp')">
       </div>
 
-      <p
-        data-en="Our lips spoke different languages. To our minds, there was silence."
-        data-id="Bibir kami berbicara dalam bahasa yang berbeda, sunyi bagi pikiran kami, namun begitu lantang di dalam hati."
-        data-ja="私たちは違う言葉を話していた。心には静けさがあった。"></p>
+      <div class="story-text">
 
-      <p
-        data-en="But in our hearts, something spoke louder than words."
-        data-id="Gantilah bagian ini dengan kisah kalian, tanggal-tanggal penting, atau pesan pribadi untuk para tamu."
-        data-ja="それでも、心の奥では、確かに大きく響いていた。"></p>
+        <div class="story-slide active">
+          <h3 data-en="The Beginning"
+              data-id="Awal Kisah"
+              data-ja="始まり"></h3>
 
+          <p data-en="Our paths crossed in 2023 at Minoh Church, Osaka. What started as a simple encounter gradually became something special. Little did we know that this would be the beginning of our journey together."
+             data-id=""
+             data-ja=""></p>
+        </div>
+
+        <div class="story-slide">
+          <h3 data-en="Growing Together"
+              data-id="Tumbuh Bersama"
+              data-ja="共に歩んで"></h3>
+
+          <p data-en="Through countless conversations, memorable adventures, and ordinary everyday moments, we discovered how much we meant to each other. Every experience brought us closer and made our bond stronger."
+             data-id=""
+             data-ja=""></p>
+        </div>
+
+        <div class="story-slide">
+          <h3 data-en="A New Chapter"
+              data-id="Babak Baru"
+              data-ja="新しい章"></h3>
+
+          <p data-en="After years of laughter, love, and shared memories, we decided to take the next step together. Now, we are excited to begin a new chapter as husband and wife."
+             data-id=""
+             data-ja=""></p>
+
+          <p data-en="We look forward to celebrating this special day with the people who have been part of our journey."
+             data-id=""
+             data-ja=""></p>
+        </div>
+
+        <div class="story-navigation">
+          <button id="storyPrev" aria-label="Previous">←</button>
+          <span id="storyCounter">01 / 03</span>
+          <button id="storyNext" aria-label="Next">→</button>
+        </div>
+
+      </div>
     </div>
   </div>
 </section>
+
 
 <section>
   <div class="container">

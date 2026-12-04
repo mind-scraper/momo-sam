@@ -565,3 +565,35 @@ footer {
 .rsvp button:hover {
   opacity: 0.85;
 }
+
+
+.story-slide {
+  display: none;
+}
+
+.story-slide.active {
+  display: block;
+}
+
+.story-image {
+  transition: background-image 0.3s ease;
+}
+
+.story-navigation {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.story-navigation button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+}
+
+#storyCounter {
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+}

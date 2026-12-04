@@ -201,3 +201,41 @@ rsvpForm.addEventListener("submit", async function(event) {
     alert(messages.error);
   }
 });
+
+
+
+const storySlides = document.querySelectorAll('.story-slide');
+const storyImage = document.getElementById('storyImage');
+const storyCounter = document.getElementById('storyCounter');
+
+const storyImages = [
+  'assets/story.webp',
+  'assets/story.webp',
+  'assets/story.webp'
+];
+
+let currentStory = 0;
+
+function updateStory() {
+  storySlides.forEach((slide, index) => {
+    slide.classList.toggle('active', index === currentStory);
+  });
+
+  storyImage.style.backgroundImage =
+    `url("${storyImages[currentStory]}")`;
+
+  storyCounter.textContent =
+    `0${currentStory + 1} / 0${storySlides.length}`;
+}
+
+document.getElementById('storyPrev').addEventListener('click', () => {
+  currentStory = Math.max(0, currentStory - 1);
+  updateStory();
+});
+
+document.getElementById('storyNext').addEventListener('click', () => {
+  currentStory = Math.min(storySlides.length - 1, currentStory + 1);
+  updateStory();
+});
+
+updateStory();
